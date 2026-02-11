@@ -2,16 +2,16 @@
 
 ## 📬 Request
 
-![T-03.1](..\images/t-03/T-03.1.png)
+![T-03.1](/images/t-03/T-03.1.png)
 
 - **Issue:** User reported that the Finance department printer was producing garbled text instead of the requested documents.  
 &nbsp;
 
 ## 🥨 Triage & Escalation
 
-![T-03.2](..\images/t-03/T-03.2.png)
+![T-03.2](/images/t-03/T-03.2.png)
 
-![T-03.3](..\images/t-03/T-03.3.png)
+![T-03.3](/images/t-03/T-03.3.png)
 
 - **Ticket Lifecycle:** Acknowledged incident and categorised as Hardware > Printer. Updated status to “In Progress” and Priority to “Moderate”. Assigned to L2 Tech after initial triage.  
 - **Initial Hypothesis:** Identified symptoms as a classic printer driver conflict or a corrupted data stream between the workstation and the hardware.
@@ -27,7 +27,7 @@
 
 ## 🪠 The Fix
 
-![T-03.4](..\images/t-03/T-03.4.png)
+![T-03.4](/images/t-03/T-03.4.png)
 
 - **Action:** Updated printer driver to the latest manufacturer version within printer properties.
 - **Verification:** Executed a successful print test from the Finance workstation to confirm the output was clear and correctly formatted.

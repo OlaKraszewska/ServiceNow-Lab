@@ -2,21 +2,21 @@
 
 ## 📬 Request
 
-![T-06.1](..\images/t-06/T-06.1.png)
+![T-06.1](/images/t-06/T-06.1.png)
 
 - **Issue:** User reported that Adobe Reader fails to launch on their laptop. Clicking the application shortcut results in no system response.  
 &nbsp;
 
 ## 🥨 Triage & Scheduling
 
-![T-06.2](..\images/t-06/T-06.2.png)
+![T-06.2](/images/t-06/T-06.2.png)
 
 - **Ticket Lifecycle:** Assigned incident to myself and changed status to “In Progress”. Categorised as Software > Applications and adjusted Priority level to "Moderate".
 - **Action:** Acknowledged the request and requested the device name to facilitate a remote session.
 
-![T-06.3](..\images/t-06/T-06.3.png)
+![T-06.3](/images/t-06/T-06.3.png)
 
-![T-06.4](..\images/t-06/T-06.4.png)
+![T-06.4](/images/t-06/T-06.4.png)
 
 - **Coordination:** Arranged a remote session for the following day to align with the user's availability.  
 &nbsp;
@@ -29,7 +29,7 @@
 
 ## 🪠 The Fix
 
-![T-06.5](..\images/t-06/T-06.5.png)
+![T-06.5](/images/t-06/T-06.5.png)
 
 - **Target:** Clear corrupted cache files to force Adobe Reader to rebuild its configuration files upon the next launch.
 - **Action:** Located and purged the Adobe application cached data from the user's local AppData profile.
@@ -38,11 +38,11 @@
 
 ## ⛱ Confirmation & Closure
 
-![T-06.6](..\images/t-06/T-06.6.png)
+![T-06.6](/images/t-06/T-06.6.png)
 
 - **Validation:** User confirmed that Adobe Reader was now opening correctly and working as expected.
 
-![T-06.7](..\images/t-06/T-06.7.png)
+![T-06.7](/images/t-06/T-06.7.png)
 
 - **Ticket Lifecycle:** Updated status to “Resolved”, then Closed following final confirmation.
 - **Documentation:** Work notes record all actions and findings gathered throughout the process. A summary of the Adobe Reader startup conflict and its resolution via the clearing of local application cache data is logged in the resolution notes.  

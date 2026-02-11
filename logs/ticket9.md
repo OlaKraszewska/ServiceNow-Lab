@@ -2,18 +2,18 @@
 
 ## 📬 Request
 
-![T-09.1](..\images/t-09/T-09.1.png)
+![T-09.1](/images/t-09/T-09.1.png)
 
 - **Issue:** User reported a loss of access to the Marketing department's shared network folder.  
 &nbsp;
 
 ## 🥨 Triage **& Guided Self-Service**
 
-![T-09.2](..\images/t-09/T-09.2.png)
+![T-09.2](/images/t-09/T-09.2.png)
 
 - **Ticket Lifecycle:** Acknowledged request and assigned to myself. Categorised as Network > File Share, updated status to “In Progress” and Priority to “Medium”.  
 
-![T-09.3](..\images/t-09/T-09.3.png)
+![T-09.3](/images/t-09/T-09.3.png)
 
 - **Initial Hypothesis:** Suspected a revocation of permissions in Active Directory, a server-side connectivity issue, or a localised mapping failure.
 - **Target:** Determine the drive’s status and establish if the fault is widespread or isolated to the user’s workstation.
@@ -24,11 +24,11 @@
 
 ## 🪠 **Diagnosis &** Fix
 
-![T-09.4](..\images/t-09/T-09.4.png)
+![T-09.4](/images/t-09/T-09.4.png)
 
 - **Fault Isolation:** The user successfully accessed the folder using the direct path. This confirmed that the network connection and permissions were functional, but the persistent drive mapping (M:) had been severed.
 
-![T-09.5](..\images/t-09/T-09.5.png)
+![T-09.5](/images/t-09/T-09.5.png)
 
 - **Diagnosis:** The local M: drive mapping was likely accidentally disconnected by the user.
 - **Target:** Re-establish the persistent drive mapping.
@@ -38,11 +38,11 @@
 
 ## ⛱ Confirmation & Closure
 
-![T-09.6](..\images/t-09/T-09.6.png)
+![T-09.6](/images/t-09/T-09.6.png)
 
 - **Validation:** User confirmed the M: drive shortcut successfully re-appeared in File Explorer and files were accessible as normal. Concluding the incident resolved through guided self-service, successfully avoiding the requirement for a remote session.
 
-![T-09.7](..\images/t-09/T-09.7.png)
+![T-09.7](/images/t-09/T-09.7.png)
 
 - **Ticket Lifecycle:** Updated status to “Resolved” and then moved to Closed .
 - **Documentation:** Work notes record all actions and findings gathered throughout the process. A summary of the drive mapping issue and its restoration via UNC path is logged in the resolution notes.  
